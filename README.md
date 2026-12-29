@@ -3,11 +3,11 @@
 ![文案检索 Pro](./docs/assets/banner.png)
 
 <p align="center">
-  <a href="https://github.com/heronbo111/copy-index-pro/releases/latest"><img src="https://img.shields.io/github/v/release/heronbo111/copy-index-pro?style=flat-square&color=2563eb&label=最新版本" alt="Latest Release"></a>
-  <img src="https://img.shields.io/badge/平台-Windows%2010%2F11%20%7C%20macOS-111827?style=flat-square" alt="Platform">
-  <img src="https://img.shields.io/badge/架构-x64%20%7C%20arm64-4f46e5?style=flat-square" alt="Arch">
+  <a href="https://github.com/heronbo111/copy-index-pro/releases/latest"><img src="https://img.shields.io/github/v/release/heronbo111/copy-index-pro?style=flat-square&amp;color=2563eb&amp;label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC" alt="Latest Release"></a>
+  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%2F11%20%7C%20macOS-111827?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x64%20%7C%20arm64-4f46e5?style=flat-square" alt="Arch">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="License MIT"></a>
-  <a href="https://github.com/heronbo111/copy-index-pro/releases"><img src="https://img.shields.io/github/downloads/heronbo111/copy-index-pro/total?style=flat-square&color=0891b2&label=下载量" alt="Downloads"></a>
+  <a href="https://github.com/heronbo111/copy-index-pro/releases"><img src="https://img.shields.io/github/downloads/heronbo111/copy-index-pro/total?style=flat-square&amp;color=0891b2&amp;label=%E4%B8%8B%E8%BD%BD%E9%87%8F" alt="Downloads"></a>
 </p>
 
 **文案检索 Pro** 是一款跑在本地的视频文案工具箱：把电脑里的课程录屏、口播素材、访谈视频丢进文件夹，自动转成逐字稿、标好每一个字的时间点。之后想找哪句话，搜一下就能秒级定位到几分几秒，一键复制单句，或者只把那一句话裁成独立视频片段。
