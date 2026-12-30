@@ -3,7 +3,7 @@
 ![文案检索 Pro](./docs/assets/banner.png)
 
 <p align="center">
-  <a href="https://github.com/heronbo111/copy-index-pro/releases/latest"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v1.0.7-2563eb?style=flat-square" alt="版本 v1.0.7"></a>
+  <a href="https://github.com/heronbo111/copy-index-pro/releases/latest"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v1.0.8-2563eb?style=flat-square" alt="版本 v1.0.8"></a>
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%2F11%20%7C%20macOS-111827?style=flat-square" alt="平台">
   <img src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x64%20%7C%20arm64-4f46e5?style=flat-square" alt="架构">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="License MIT"></a>
@@ -22,10 +22,10 @@
 
 | 你的电脑 | 下载哪个文件 | 说明 |
 | --- | --- | --- |
-| Windows 10 / 11（64 位） | `CopyIndexPro-1.0.7-x64-setup.exe` | 双击安装即可，桌面自动创建圆角图标快捷方式 |
-| Mac（M1 / M2 / M3 / M4 等 Apple 芯片） | `CopyIndexPro-1.0.7-arm64.dmg` | 打开后把 App 拖进「应用程序」文件夹 |
-| Mac（老款 Intel 芯片） | `CopyIndexPro-1.0.7-x64.dmg` | 打开后把 App 拖进「应用程序」文件夹 |
-| Mac 在线更新专用包 | `CopyIndexPro-1.0.7-arm64.zip` / `x64.zip` | 软件内自动更新时使用，手动安装下载上面的 `.dmg` 即可 |
+| Windows 10 / 11（64 位） | `CopyIndexPro-1.0.8-x64-setup.exe` | 双击安装即可，桌面自动创建圆角图标快捷方式 |
+| Mac（M1 / M2 / M3 / M4 等 Apple 芯片） | `CopyIndexPro-1.0.8-arm64.dmg` | 打开后把 App 拖进「应用程序」文件夹 |
+| Mac（老款 Intel 芯片） | `CopyIndexPro-1.0.8-x64.dmg` | 打开后把 App 拖进「应用程序」文件夹 |
+| Mac 在线更新专用包 | `CopyIndexPro-1.0.8-arm64.zip` / `x64.zip` | 软件内自动更新时使用，手动安装下载上面的 `.dmg` 即可 |
 
 > 查看芯片类型：Mac 左上角苹果菜单 →「关于本机」，看到「芯片 Apple M…」就是选 `arm64`，看到「处理器 Intel」就选 `x64`。
 
@@ -36,6 +36,7 @@
 - 🔍 **全文秒级检索**：几千条素材里搜一个词，立刻列出所有命中句子并黄色高亮，支持按目录、分类、时长、发布日期筛选。
 - ✂️ **单句精准裁切与复制**：详情页每一句话旁边都有「复制」和「裁切」，「裁出这一句」完成后会直接弹出资源管理器并选中生成的视频文件。
 - 🖼️ **原比例封面，舒朗排版**：素材封面严格按原视频宽高比完整展示，不裁切、不拉伸、不挤压，素材再多也不密集。
+- 🗑️ **单条删除与批量删除**：素材卡片悬停就能删、多选一键批量删；转写队列和详情页也能直接删。默认只删软件里的记录、保留电脑上的原视频，也可选连原视频文件一起删掉。
 - 🌗 **顺手好用的细节**：浅色 / 深色主题平滑切换、右上角统一风格提示卡片、归类目录完整保留、在线更新提醒。
 
 ## 界面预览
@@ -71,14 +72,14 @@
 软件内点击右上角 `…` →「检查更新」，即可自动下载并安装新版本。
 
 > **从 v1.0.6 升级到 v1.0.7 的小提示**：因为在线更新脚本是由旧版本（v1.0.6）负责启动的，这一次升级的最后一步仍会弹出一次命令行黑窗，属于预期现象，稍等片刻软件会自动重新打开。升到 v1.0.7 后，以后升级到更新版本时就不会再弹黑窗了。
-> 如果不想看到这一次窗口，也可以直接下载 `CopyIndexPro-1.0.7-x64-setup.exe` 双击覆盖安装，素材库数据会完整保留。
+> 如果不想看到这一次窗口，也可以直接下载 `CopyIndexPro-1.0.8-x64-setup.exe` 双击覆盖安装，素材库数据会完整保留。
 
 ## 文件完整性校验（SHA-256）
 
 每个正式版本的下载页都附带 `SHA256SUMS.txt`，可用于核对安装包下载是否完整：
 
-- **Windows**：在文件所在目录打开终端运行 `certutil -hashfile CopyIndexPro-1.0.7-x64-setup.exe SHA256`，对比输出的哈希值。
-- **macOS**：在终端进入下载目录运行 `shasum -a 256 CopyIndexPro-1.0.7-arm64.dmg`，对比输出的哈希值。
+- **Windows**：在文件所在目录打开终端运行 `certutil -hashfile CopyIndexPro-1.0.8-x64-setup.exe SHA256`，对比输出的哈希值。
+- **macOS**：在终端进入下载目录运行 `shasum -a 256 CopyIndexPro-1.0.8-arm64.dmg`，对比输出的哈希值。
 
 ## 更新日志
 
